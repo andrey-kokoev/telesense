@@ -100,4 +100,4 @@ vp run --filter telesense deploy
 
 ## License
 
-The earlier README.md identified the project as MIT. Preserve all earlier MIT grants as well as the Apache-2.0 grant. Earlier grants remain valid. MITNC-1.0 applies to eligible material. See LICENSE and LICENSE-NOTICES.txt in the repository root.
+The earlier README.md identified the project as MIT. Preserve all earlier MIT grants as well as the Apache-2.0 grant. Earlier grants remain valid. MITNC-1.0 applies to eligible material. See LICENSE and NOTICE in the repository root.
